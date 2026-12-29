@@ -1,0 +1,38 @@
+{
+  "B1": {
+    "samples": 12,
+    "PASS": 11,
+    "WARN": 0,
+    "FAIL": 1,
+    "pass_rate": 0.917,
+    "median_coverage": 1551.2,
+    "median_on_target_rate": 0.778
+  },
+  "B2": {
+    "samples": 12,
+    "PASS": 11,
+    "WARN": 0,
+    "FAIL": 1,
+    "pass_rate": 0.917,
+    "median_coverage": 1388.1,
+    "median_on_target_rate": 0.816
+  },
+  "B3": {
+    "samples": 12,
+    "PASS": 12,
+    "WARN": 0,
+    "FAIL": 0,
+    "pass_rate": 1.0,
+    "median_coverage": 1624.7,
+    "median_on_target_rate": 0.841
+  },
+  "B4": {
+    "samples": 12,
+    "PASS": 11,
+    "WARN": 0,
+    "FAIL": 1,
+    "pass_rate": 0.917,
+    "median_coverage": 994.2,
+    "median_on_target_rate": 0.776
+  }
+}

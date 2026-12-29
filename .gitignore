@@ -1,0 +1,6 @@
+.venv/
+work/
+.snakemake/
+.nextflow*
+results-nextflow/
+__pycache__/

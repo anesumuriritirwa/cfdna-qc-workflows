@@ -1,0 +1,6 @@
+name: cfdna-qc
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.12
+  - snakemake-minimal
+  - nextflow
